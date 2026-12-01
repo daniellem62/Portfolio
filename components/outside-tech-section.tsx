@@ -17,9 +17,7 @@ export function OutsideTechSection() {
             camping, hiking, travelling and discovering new food. I've also
             recently taken up dinghy sailing and have been enjoying the
             challenge of learning a completely new skill. I've been fascinated
-            by the natural world for as long as I can remember. My background in
-            animal care once led me towards a dream of studying zoology, and
-            that curiosity eventually took me on safari in Kenya.
+            by the natural world for as long as I can remember. 
           </p>
           <p>
             The same curiosity that had me surrounded by telescopes and
